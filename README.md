@@ -1,4 +1,4 @@
-# OOP--Array and Pointer--assignmentHere is your **corrected EXACT 350-word README (for C++)**:
+# OOP--Array and Pointer--assignment
 
 ---
 
